@@ -52,7 +52,7 @@
     },
     {
       "provider": "jsdelivr",
-      "library": "bootstrap@5.3.8",
+      "library": "bootstrap@5.3.9",
       "destination": "src/WebApp/wwwroot/css/bootstrap",
       "fileMappings": [
         {
