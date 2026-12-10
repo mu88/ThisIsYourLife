@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.1"></a>
+## [7.0.1](https://www.github.com/mu88/ThisIsYourLife/releases/tag/7.0.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* update .NET runtime security patch ([60b0de5](https://www.github.com/mu88/ThisIsYourLife/commit/60b0de56737d9a922cc5741859b71d22544d12ae))
+
+### 🔧 Chores
+
+* **deps:** update dependency dotnet-sonarscanner to v12.1.0 ([5b40545](https://www.github.com/mu88/ThisIsYourLife/commit/5b405458671d8010fd042f256f70e711bfee35f8))
+* **deps:** update Stryker to 5.2.0 ([27a54ee](https://www.github.com/mu88/ThisIsYourLife/commit/27a54ee963905324df7ab19f130498a6fed261fd))
+
 <a name="7.0.0"></a>
 ## [7.0.0](https://www.github.com/mu88/ThisIsYourLife/releases/tag/7.0.0) (2026-11-27)
 
