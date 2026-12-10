@@ -4,9 +4,9 @@
     "net11.0": {
       "Microsoft.AspNetCore.App.Internal.Assets": {
         "type": "Direct",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "Mc4ywjacnewbl9TPTfRaBxGpBJudLEHCpJrG4digzG5v32aJkC1PwCDHwSq0nPiuMftMVAqnlhl6nKZpW60Gwg=="
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "zg+7eHdQl5MJqpSFvLN/SyfuxiMo7nM3QZY9KnOU8J1uZQ6aPToYYr58Qrmhp4pVHfxvpms5dP4dkSwsIZvO9g=="
       },
       "Microsoft.AspNetCore.Components.CustomElements": {
         "type": "Direct",
@@ -245,9 +245,9 @@
       "businessservices": {
         "type": "Project",
         "dependencies": {
-          "DTO": "[6.0.1, )",
-          "Entities": "[6.0.1, )",
-          "Logging": "[6.0.1, )",
+          "DTO": "[7.0.0, )",
+          "Entities": "[7.0.0, )",
+          "Logging": "[7.0.0, )",
           "mu88.Shared": "[9.0.1, )"
         }
       },
@@ -272,9 +272,9 @@
       "persistence": {
         "type": "Project",
         "dependencies": {
-          "BusinessServices": "[6.0.1, )",
-          "Entities": "[6.0.1, )",
-          "Logging": "[6.0.1, )",
+          "BusinessServices": "[7.0.0, )",
+          "Entities": "[7.0.0, )",
+          "Logging": "[7.0.0, )",
           "Microsoft.EntityFrameworkCore": "[11.0.0, )",
           "Microsoft.EntityFrameworkCore.Proxies": "[11.0.0, )",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, )",
