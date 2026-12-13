@@ -47,7 +47,8 @@
       "library": "spin.js@4.1.2",
       "destination": "src/WebApp/wwwroot/spin",
       "files": [
-        "spin.min.js"
+        "spin.min.js",
+        "spin.min.css"
       ]
     },
     {

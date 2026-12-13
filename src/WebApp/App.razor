@@ -13,6 +13,7 @@
         <link rel="stylesheet" href="@Assets["leaflet/MarkerCluster.css"]"/>
         <link rel="stylesheet" href="@Assets["leaflet/MarkerCluster.Default.css"]"/>
         <link rel="stylesheet" href="@Assets["css/bootstrap/bootstrap.min.css"]"/>
+        <link rel="stylesheet" href="@Assets["spin/spin.min.css"]"/>
         <link href="@Assets["css/site.css"]" rel="stylesheet"/>
         <link href="@Assets["WebApp.styles.css"]" rel="stylesheet"/>
         <link rel="shortcut icon" type="image/x-icon" href="@Assets["favicon.ico"]"/>
@@ -27,13 +28,18 @@
             <a class="dismiss">🗙</a>
         </div>
 
-        <script src="@Assets["_framework/blazor.web.js"]"></script>
+        <script src="@Assets["_framework/blazor.web.js"]" autostart="false"></script>
 
         <script src="@Assets["js/Shared.js"]"></script>
 
         <script src="@Assets["leaflet/leaflet.js"]"></script>
         <script src="@Assets["leaflet/leaflet.markercluster.js"]"></script>
-        <script src="@Assets["spin/spin.min.js"]"></script>
-        <script src="@Assets["leaflet.spin/leaflet.spin.min.js"]"></script>
+
+        <script type="module">
+            import { Spinner } from "./@Assets["spin/spin.min.js"]";
+            window.Spinner = Spinner;
+            await import("./@Assets["leaflet.spin/leaflet.spin.min.js"]");
+            await Blazor.start();
+        </script>
     </body>
 </html>
