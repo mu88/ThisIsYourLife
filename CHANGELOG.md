@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.2"></a>
+## [7.0.2](https://www.github.com/mu88/ThisIsYourLife/releases/tag/7.0.2) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* initialize map spinner before Blazor starts ([cc58bce](https://www.github.com/mu88/ThisIsYourLife/commit/cc58bce7a870240b22216addca0ee34fcded901f))
+
 <a name="7.0.1"></a>
 ## [7.0.1](https://www.github.com/mu88/ThisIsYourLife/releases/tag/7.0.1) (2026-12-10)
 
